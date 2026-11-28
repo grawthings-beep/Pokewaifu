@@ -1,0 +1,4 @@
+.git
+**/__pycache__
+*.safetensors
+.env

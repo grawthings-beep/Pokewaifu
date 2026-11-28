@@ -1,0 +1,225 @@
+{
+  "models": [
+    {
+      "name": "WAI-ANIMA checkpoint v1.0",
+      "enabled": true,
+      "required": true,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/waiANIMA_v10Base10.safetensors",
+      "path": "models/diffusion_models/waiANIMA_v10Base10.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1073741824
+    },
+    {
+      "name": "Anima Qwen text encoder",
+      "enabled": true,
+      "required": true,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/text_encoders/qwen_3_06b_base.safetensors?download=true",
+      "path": "models/text_encoders/qwen_3_06b_base.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 104857600
+    },
+    {
+      "name": "Anima Qwen image VAE",
+      "enabled": true,
+      "required": true,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/circlestone-labs/Anima/resolve/main/split_files/vae/qwen_image_vae.safetensors?download=true",
+      "path": "models/vae/qwen_image_vae.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 10485760
+    },
+    {
+      "name": "Anima Turbo LoRA v0.2 (speed / step-reduction)",
+      "enabled": true,
+      "required": true,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/anima-turbo-lora-v0.2.safetensors",
+      "path": "models/loras/anima-turbo-lora-v0.2.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Skin Texture Detail LoRA",
+      "enabled": true,
+      "required": true,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/%40skintextureV1%20(1).safetensors",
+      "path": "models/loras/anima/Skin Texture Detail.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Lillie Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/anima_lillie.safetensors",
+      "path": "models/loras/anima/Lillie - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Elesa Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/anima_elesa.safetensors",
+      "path": "models/loras/anima/Elesa - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/anima_serena.safetensors",
+      "path": "models/loras/anima/Serena - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Lillie Pokemon Anima Base v1.0 LoRA (by Konan)",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/nikke-loras/resolve/main/LilliePokemon_AnimaBaseV10_byKonan.safetensors",
+      "path": "models/loras/anima/LilliePokemon_AnimaBaseV10_byKonan.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Iono Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_iono.safetensors",
+      "path": "models/loras/anima/Iono - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Lillie White Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_lillie_white.safetensors",
+      "path": "models/loras/anima/Lillie White - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena XY 000003 Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_serena_xy-000003.safetensors",
+      "path": "models/loras/anima/Serena XY 000003 - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena XY 000004 Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_serena_xy-000004.safetensors",
+      "path": "models/loras/anima/Serena XY 000004 - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena XY 000005 Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_serena_xy-000005.safetensors",
+      "path": "models/loras/anima/Serena XY 000005 - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena XY 000006 Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_serena_xy-000006.safetensors",
+      "path": "models/loras/anima/Serena XY 000006 - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena XY 000007 Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_serena_xy-000007.safetensors",
+      "path": "models/loras/anima/Serena XY 000007 - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Serena XY Final Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_serena_xy.safetensors",
+      "path": "models/loras/anima/Serena XY Final - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    }
+  ]
+}
