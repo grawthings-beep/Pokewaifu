@@ -36,7 +36,7 @@ NIKKEキャラ、別チェックポイント、ControlNet、ESRGANなどはダ�
 ## 一括生成
 
 ComfyUIで **Anima Apps → 02_プロンプト一括_latent高解像度** を開きます。プロンプトを空行で区切り、
-LoRA 2で使いたいキャラを選択。LoRA 1はTurbo（0.60）、LoRA 3はSkin Texture（0.45）です。
+LoRA 2で使いたいキャラを選択。LoRA 1はTurbo（0.60）、LoRA 3はSkin Texture（0.70）です。
 同じモデルとLoRAを両パスに適用します。既定は1152×1536で18ステップ、latentをbislerpで1.5倍にして
 1728×2304で8ステップ（denoise 0.55、両方CFG 1）。最終画像の保存とZIP出力も元の構成のままです。
 

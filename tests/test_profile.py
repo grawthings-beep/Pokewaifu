@@ -71,8 +71,9 @@ class ProfileTests(unittest.TestCase):
             self.assertEqual(source(positive, 1), queue)
             self.assertEqual(source(sampler, 4), queue)
             model = source(sampler, 0)
-            for filename in (SKIN, "(none)", TURBO):
-                self.assertEqual((model["type"], model["widgets_values"][0]), ("AnimaAppLoRA", filename))
+            for filename, strength in ((SKIN, 0.70), ("(none)", 0.90), (TURBO, 0.60)):
+                self.assertEqual((model["type"], model["widgets_values"]),
+                                 ("AnimaAppLoRA", [filename, strength]))
                 model = source(model, 0)
             self.assertEqual(model, one("AnimaNegPipToggle"))
             self.assertEqual(source(model, 0)["widgets_values"][0], WAI)
