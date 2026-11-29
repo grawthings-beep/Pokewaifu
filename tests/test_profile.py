@@ -14,14 +14,10 @@ SKIN = "anima/Skin Texture Detail.safetensors"
 
 class ProfileTests(unittest.TestCase):
     def test_only_requested_weights(self):
-        characters = {
-            "Iono", "Lillie White", "Serena XY Final", "Lillie", "Elesa", "Serena",
-            *(f"Serena XY {n:06}" for n in range(3, 8)),
-        }
+        characters = {"Iono", "Lillie White", "Serena XY 000004"}
         expected = {
             f"models/diffusion_models/{WAI}", f"models/text_encoders/{ENCODER}",
             f"models/vae/{VAE}", f"models/loras/{TURBO}", f"models/loras/{SKIN}",
-            "models/loras/anima/LilliePokemon_AnimaBaseV10_byKonan.safetensors",
             *(f"models/loras/anima/{n} - Anima.safetensors" for n in characters),
         }
         self.assertCountEqual([m["path"] for m in MODELS], expected)
@@ -39,8 +35,7 @@ class ProfileTests(unittest.TestCase):
         prefix = "https://huggingface.co/uwgm/Poke/resolve/main/"
         actual = {m["url"][len(prefix):]: m["path"] for m in MODELS if m["url"].startswith(prefix)}
         expected = {"anima_iono": "Iono", "anima_lillie_white": "Lillie White",
-                    "anima_serena_xy": "Serena XY Final"}
-        expected.update({f"anima_serena_xy-{n:06}": f"Serena XY {n:06}" for n in range(3, 8)})
+                    "anima_serena_xy-000004": "Serena XY 000004"}
         self.assertEqual(actual, {k + ".safetensors": f"models/loras/anima/{v} - Anima.safetensors"
                                   for k, v in expected.items()})
         skin = next(m for m in MODELS if m["path"] == f"models/loras/{SKIN}")
