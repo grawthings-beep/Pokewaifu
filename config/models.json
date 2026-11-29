@@ -157,6 +157,32 @@
       "min_bytes": 1048576
     },
     {
+      "name": "Taunie ZA Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_taunie_za.safetensors",
+      "path": "models/loras/anima/Taunie ZA - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Canari ZA Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_canari_za.safetensors",
+      "path": "models/loras/anima/Canari ZA - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
       "name": "Iono Anima LoRA",
       "enabled": true,
       "required": false,
