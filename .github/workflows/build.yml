@@ -16,6 +16,10 @@ jobs:
           python3 -m unittest discover -s tests -v
           bash -n scripts/start.sh
           bash -n scripts/install.sh
+      - name: Make room for the CUDA image on the ephemeral hosted runner
+        run: |
+          sudo rm -rf -- /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+          df -h /var/lib/docker
       - uses: docker/setup-buildx-action@v3
       - uses: docker/login-action@v3
         with:
