@@ -2,21 +2,6 @@
 # Tested CUDA 12.8 / Anima frontend and runtime, without downloading any weights at build time.
 FROM ghcr.io/grawthings-beep/anima-image-runpod@sha256:5bda1fdebcb929f5e5ce69e6b8c16ee04b1e57ec501462dda3e0dbec809e7b6c AS runtime
 WORKDIR /opt/pokewaifu
-# A RunPod volume can hide the parent image's checkout under /workspace.
-RUN python3 - <<'PY'
-from pathlib import Path
-import shutil
-import sys
-sys.path.insert(0, "/opt/runpod-anima-image/scripts")
-from check_regional_runtime import find_comfy
-
-source = find_comfy().resolve()
-assert (source / "comfy/model_management.py").is_file() and (source / "folder_paths.py").is_file()
-target = Path("/opt/pokewaifu/ComfyUI")
-print(f"Bundling ComfyUI: {source} -> {target}", flush=True)
-shutil.copytree(source, target, symlinks=True, ignore=shutil.ignore_patterns(
-    ".git", "__pycache__", ".venv", "venv", "*.safetensors"))
-PY
 COPY config/ config/
 COPY workflows/ workflows/
 COPY batch/ batch/

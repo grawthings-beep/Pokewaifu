@@ -4,7 +4,7 @@ is_comfyui() {
   [[ -f "$1/main.py" && -f "$1/folder_paths.py" && -f "$1/comfy/model_management.py" ]]
 }
 if [[ -z "${COMFYUI_DIR:-}" ]] || ! is_comfyui "$COMFYUI_DIR"; then
-  COMFYUI_DIR=/opt/pokewaifu/ComfyUI
+  COMFYUI_DIR=/opt/comfyui-baked
 fi
 is_comfyui "$COMFYUI_DIR" || { echo "ERROR: incomplete ComfyUI installation: $COMFYUI_DIR" >&2; exit 2; }
 export COMFYUI_DIR

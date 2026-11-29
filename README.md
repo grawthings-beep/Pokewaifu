@@ -16,7 +16,7 @@ GHCRパッケージが非公開の場合は、RunPodの **Registry authenticatio
 当該パッケージを読めるトークン（classic PATの `read:packages`）を指定します。HF_TOKENとは別です。
 CUDA 12.8の親イメージはダイジェスト固定。ビルドにHugging FaceやCivitaiのトークンは不要です。
 
-ComfyUI本体はイメージ内の `/opt/pokewaifu/ComfyUI` に同梱しており、`COMFYUI_DIR` の指定は不要です。
+親イメージに同梱された `/opt/comfyui-baked` を直接使うため、`COMFYUI_DIR` の指定は不要です。
 空のボリュームを `/workspace` にマウントしても起動できます。公開前に、空の `/workspace`・CPU・モデルなしで
 起動して、一括生成ノードとZIP保存ノードがHTTP APIに登録されることをテストします。
 
