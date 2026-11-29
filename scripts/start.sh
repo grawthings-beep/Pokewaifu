@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
-for dir in "${COMFYUI_DIR:-}" /opt/ComfyUI /workspace/ComfyUI /workspace/comfyui /comfyui /ComfyUI /app/ComfyUI; do
-  if [[ -n "$dir" && -f "$dir/main.py" ]]; then
-    export COMFYUI_DIR="$dir"
-    break
-  fi
-done
-[[ -f "${COMFYUI_DIR:?ComfyUI not found}/main.py" ]] || exit 2
+is_comfyui() {
+  [[ -f "$1/main.py" && -f "$1/folder_paths.py" && -f "$1/comfy/model_management.py" ]]
+}
+if [[ -z "${COMFYUI_DIR:-}" ]] || ! is_comfyui "$COMFYUI_DIR"; then
+  COMFYUI_DIR=/opt/pokewaifu/ComfyUI
+fi
+is_comfyui "$COMFYUI_DIR" || { echo "ERROR: incomplete ComfyUI installation: $COMFYUI_DIR" >&2; exit 2; }
+export COMFYUI_DIR
+echo "Using ComfyUI: $COMFYUI_DIR"
 export WORKSPACE_DIR="${WORKSPACE_DIR:-/workspace/comfyui}"
 export COMFYUI_USER_DIR="${COMFYUI_USER_DIR:-$WORKSPACE_DIR/pokewaifu-user}"
 export COMFYUI_WORKFLOW_DIR="${COMFYUI_WORKFLOW_DIR:-$COMFYUI_USER_DIR/default/workflows}"
