@@ -22,9 +22,9 @@ CUDA 12.8の親イメージはダイジェスト固定。ビルドにHugging Fac
 |---|---|
 | 生成に必須 | WAI-ANIMA v1.0、Qwen 3 0.6Bテキストエンコーダー、Qwen Image VAE |
 | 共通LoRA | Anima Turbo v0.2、Skin Texture Detail |
-| ポケモンLoRA | Lillie White、Iono（ナンジャモ）、Serena XY 000004 |
+| ポケモンLoRA | Lillie White、Iono（ナンジャモ）、Serena XY 000004、Jasmine HGSS、Koharu、Lana、May ORAS、Misty、Skyla BW、Whitney HGSS |
 
-上記8ファイルだけを対象にし、HFリポジトリ全体は同期しません。各キャラは任意ダウンロードなので、
+上記15ファイルだけを対象にし、HFリポジトリ全体は同期しません。各キャラは任意ダウンロードなので、
 1本が取得できなくても他のキャラで起動できます（ログの `WARN optional model failed` で確認）。
 WAI・エンコーダー・VAE・Turbo・Skin Textureは既定のワークフローで使用するため必須です。
 NIKKEキャラ、別チェックポイント、ControlNet、ESRGANなどはダウンロードしません。
