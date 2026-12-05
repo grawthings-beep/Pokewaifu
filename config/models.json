@@ -183,6 +183,45 @@
       "min_bytes": 1048576
     },
     {
+      "name": "Dawn Handsfree Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_dawn_handsfree.safetensors",
+      "path": "models/loras/anima/Dawn Handsfree - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Lisia ORAS Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_lisia_oras.safetensors",
+      "path": "models/loras/anima/Lisia ORAS - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Marnie SWSH Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/anima_marnie_swsh.safetensors",
+      "path": "models/loras/anima/Marnie SWSH - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
       "name": "Iono Anima LoRA",
       "enabled": true,
       "required": false,
