@@ -222,6 +222,32 @@
       "min_bytes": 1048576
     },
     {
+      "name": "Pokemon XY 4 Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/_pokemonxy_anima_4.safetensors",
+      "path": "models/loras/anima/Pokemon XY 4 - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
+      "name": "Legends ZA Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/legends_za.safetensors",
+      "path": "models/loras/anima/Legends ZA - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
       "name": "Furina Anima LoRA",
       "enabled": true,
       "required": false,

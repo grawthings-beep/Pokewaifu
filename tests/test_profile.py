@@ -17,7 +17,7 @@ class ProfileTests(unittest.TestCase):
         characters = {"Iono", "Lillie White", "Serena XY 000004", "Jasmine HGSS",
                       "Koharu", "Lana", "May ORAS", "Misty", "Skyla BW", "Whitney HGSS",
                       "Taunie ZA", "Canari ZA", "Dawn Handsfree", "Lisia ORAS", "Marnie SWSH",
-                      "Furina", "Hu Tao"}
+                      "Pokemon XY 4", "Legends ZA", "Furina", "Hu Tao"}
         expected = {
             f"models/diffusion_models/{WAI}", f"models/text_encoders/{ENCODER}",
             f"models/vae/{VAE}", f"models/loras/{TURBO}", f"models/loras/{SKIN}",
@@ -45,6 +45,7 @@ class ProfileTests(unittest.TestCase):
                     "anima_whitney_hgss": "Whitney HGSS", "anima_taunie_za": "Taunie ZA",
                     "anima_canari_za": "Canari ZA", "anima_dawn_handsfree": "Dawn Handsfree",
                     "anima_lisia_oras": "Lisia ORAS", "anima_marnie_swsh": "Marnie SWSH",
+                    "_pokemonxy_anima_4": "Pokemon XY 4", "legends_za": "Legends ZA",
                     "anima_furina": "Furina", "anima_hutao": "Hu Tao"}
         self.assertEqual(actual, {k + ".safetensors": f"models/loras/anima/{v} - Anima.safetensors"
                                   for k, v in expected.items()})
