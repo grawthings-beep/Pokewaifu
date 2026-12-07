@@ -16,7 +16,8 @@ class ProfileTests(unittest.TestCase):
     def test_only_requested_weights(self):
         characters = {"Iono", "Lillie White", "Serena XY 000004", "Jasmine HGSS",
                       "Koharu", "Lana", "May ORAS", "Misty", "Skyla BW", "Whitney HGSS",
-                      "Taunie ZA", "Canari ZA", "Dawn Handsfree", "Lisia ORAS", "Marnie SWSH",
+                      "Taunie ZA", "Canari ZA", "Dawn Handsfree", "Dawn V1.0 by Konan",
+                      "Lisia ORAS", "Marnie SWSH",
                       "Pokemon XY 4", "Legends ZA", "Furina", "Hu Tao"}
         expected = {
             f"models/diffusion_models/{WAI}", f"models/text_encoders/{ENCODER}",
@@ -44,6 +45,7 @@ class ProfileTests(unittest.TestCase):
                     "anima_misty": "Misty", "anima_skyla_bw": "Skyla BW",
                     "anima_whitney_hgss": "Whitney HGSS", "anima_taunie_za": "Taunie ZA",
                     "anima_canari_za": "Canari ZA", "anima_dawn_handsfree": "Dawn Handsfree",
+                    "Dawn_AnimaV10_byKonan": "Dawn V1.0 by Konan",
                     "anima_lisia_oras": "Lisia ORAS", "anima_marnie_swsh": "Marnie SWSH",
                     "_pokemonxy_anima_4": "Pokemon XY 4", "legends_za": "Legends ZA",
                     "anima_furina": "Furina", "anima_hutao": "Hu Tao"}

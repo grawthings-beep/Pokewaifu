@@ -196,6 +196,19 @@
       "min_bytes": 1048576
     },
     {
+      "name": "Dawn V1.0 by Konan Anima LoRA",
+      "enabled": true,
+      "required": false,
+      "method": "curl",
+      "use_aria2": false,
+      "url": "https://huggingface.co/uwgm/Poke/resolve/main/Dawn_AnimaV10_byKonan.safetensors",
+      "path": "models/loras/anima/Dawn V1.0 by Konan - Anima.safetensors",
+      "headers": {
+        "Authorization": "Bearer ${HF_TOKEN}"
+      },
+      "min_bytes": 1048576
+    },
+    {
       "name": "Lisia ORAS Anima LoRA",
       "enabled": true,
       "required": false,
